@@ -1,1 +1,1 @@
-{"code": 21, "name": "0.21", "notes": "Every recipe is checked twice: ingredients that are only in the steps are found too, and lines that couldn't be read are shown"}
+{"code": 22, "name": "0.22", "notes": "No more duplicates, chosen frames keep their framing, videos show whole, your own categories by name, a Pasta course, and every recipe is compared with its post"}
