@@ -1,1 +1,1 @@
-{"code": 20, "name": "0.20", "notes": "Part names like Muffin batter and Crumble are read properly, including in saved recipes."}
+{"code": 21, "name": "0.21", "notes": "Every recipe is checked twice: ingredients that are only in the steps are found too, and lines that couldn't be read are shown"}
