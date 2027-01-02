@@ -1,1 +1,1 @@
-{"code": 19, "name": "0.19", "notes": "Go through a post's video frame by frame to pick the photo, then remove text or sharpen it. Recipe pages keep words like granulated and all-purpose."}
+{"code": 20, "name": "0.20", "notes": "Part names like Muffin batter and Crumble are read properly, including in saved recipes."}
